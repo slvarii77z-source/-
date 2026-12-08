@@ -1,0 +1,6 @@
+{
+  "name": "سِراج — مساحة الذكاء الاصطناعي",
+  "description": "مساحة عمل عربية متكاملة للذكاء الاصطناعي للمحادثة الفورية، البحث الموثق، تحليل الصور، وصياغة المحتوى.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
